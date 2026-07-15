@@ -99,21 +99,6 @@ gallery.addEventListener('click', function(event) {
   }
 });
 
-// gallery.addEventListener('click', function(event) {
-//   if (event.target.tagName === 'IMG') {
-//     console.log('image clicked');
-//   }
-// });
-
-// images.forEach(function(image) {
-//   const img = document.createElement('img');
-
-//   img.dataset.hd = image.hd;
-//   img.dataset.caption = image.caption;
-
-//   gallery.appendChild(img);
-// });
-
 viewer.addEventListener('click', function() {
   viewer.classList.add('hidden');
 });
